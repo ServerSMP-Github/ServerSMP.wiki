@@ -2,7 +2,7 @@
 Here is a snippet of an example command for vscode, atom and sublime text!
 
 ## VsCode
-`
+```
 {
 	"!djs": {
 		"prefix": "!djs",
@@ -33,10 +33,10 @@ Here is a snippet of an example command for vscode, atom and sublime text!
 		"description": "[djs]"
 	}
 }
-`
+```
 
 ## Atom
-`
+```
 '.source.js':
   'Snippet Name':
     'prefix': '!djs'
@@ -65,10 +65,10 @@ module.exports = {
     }
   }
         """
-`
+```
 
 ## Sublime text
-`
+```
 <snippet>
   <content><![CDATA[
 const { MessageEmbed, Message, Client } = require('discord.js');
@@ -100,4 +100,4 @@ module.exports = {
   <!-- Optional: Set a scope to limit where the snippet will trigger -->
   <!-- <scope >source.python</scope > -->
 </snippet>
-`
+```
