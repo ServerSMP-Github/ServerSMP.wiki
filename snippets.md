@@ -1,5 +1,5 @@
 # Code snippets
-Here is a snippet of an example command for vscode, atom and sublime text!
+Here are snippet for an example command for vscode, atom and sublime text!
 
 ## VsCode
 ```
