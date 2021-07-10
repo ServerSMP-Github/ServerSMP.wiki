@@ -1,9 +1,3 @@
-```Yes this is a copy of readme!```
-
-# ServerSMP - BOT
-
-This is a discord bot, that has a lot of stuff in it like meme's, economy, admin, extra, etc.
-
 ## Local
 1. So start by downloading it, then extract it.
 2. Find the file names `.env.schema` then rename it to `.env`, then configure that.
