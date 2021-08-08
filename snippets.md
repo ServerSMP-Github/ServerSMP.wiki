@@ -20,6 +20,7 @@ Here are snippet for an example command for vscode, atom and sublime text!
 			"    userPremium: , // is the command user premium EX: false\r",
 			"    guildPremium: , // is the command guild premium EX: false\r",
 			"    cooldown: , // cooldown for command (remove if not used) EX: 0\r",
+			"    owner: , // if command can only be used by owner EX: false\r",
 			"    /** \r",
 			"     * @param {Client} client \r",
 			"     * @param {Message} message \r",
@@ -54,6 +55,7 @@ module.exports = {
     userPremium: , // is the command user premium EX: false
     guildPremium: , // is the command guild premium EX: false
     cooldown: , // cooldown for command (remove if not used) EX: 0
+    owner: , // if command can only be used by owner EX: false
 
     /**
     * @param {Client} client
@@ -84,6 +86,7 @@ module.exports = {
     userPremium: , // is the command user premium EX: false
     guildPremium: , // is the command guild premium EX: false
     cooldown: , // cooldown for command (remove if not used) EX: 0
+    owner: , // if command can only be used by owner EX: false
 
     /**
     * @param {Client} client
@@ -118,6 +121,7 @@ module.exports = {
     userPremium: , // is the command user premium EX: false
     guildPremium: , // is the command guild premium EX: false
     cooldown: , // cooldown for command (remove if not used) EX: 0
+    owner: , // if command can only be used by owner EX: false
 
     /**
     * @param {Client} client
