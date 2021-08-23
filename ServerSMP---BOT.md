@@ -1,3 +1,9 @@
+# ServerSMP - BOT
+
+This is a discord bot, that has a lot of stuff in it like meme's, economy, admin, extra, etc.
+
+![banner](https://serversmp.arpismp.ml/banner.png)
+
 # Setup
 The bot has setup for `Local`, `Heroku`, `Glitch`, `Replit` and maybe `Docker`. But also I do host the bot if you want to `Invite` it?
 
@@ -11,7 +17,7 @@ The bot has setup for `Local`, `Heroku`, `Glitch`, `Replit` and maybe `Docker`. 
 ## Heroku
 This clone's the project to [Heroku](https://heroku.com/).
 
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/Prince527GitHub/ServerSMP-BOT/)
 
 ## Glitch (it is from ```Disc 11 by Zhycorp```)
 You can still use Glitch and keep it online in this project.
