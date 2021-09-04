@@ -1,5 +1,5 @@
-# ServerSMP - BOT
+# ServerSMP
 
-This is a discord bot, that has a lot of stuff in it like meme's, economy, admin, extra, etc.
+There are some discord bots.
 
-![banner](https://serversmp.netlify.app/banner.png)
+![banner](https://serversmp.netlify.app/banner-smp.png)
