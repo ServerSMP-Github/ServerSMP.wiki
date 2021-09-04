@@ -2,4 +2,4 @@
 
 There are some discord bots.
 
-![banner](https://serversmp.netlify.app/banner-smp.png)
+![banner](https://github.com/Prince527GitHub/ServerSMP-BOT/blob/web/assets/banner-smp.png?raw=true)
