@@ -76,40 +76,37 @@ So ya I do host the bot if you want to invite it.
 # Config
 
 ### TOKEN
-> Your Discord bot's token. **(options: `your-bots-token`)** [Link]()
+> Your Discord bot's token. **(options: `your-bots-token`)** [Link](https://github.com/Prince527GitHub/ServerSMP-BOT/blob/wiki/ServerSMP%20-%20BOT/token.md)
 
 ### PREFIX
-> Your bot's prefix. **(options: `your-bots-prefix`)** [Link]()
+> Your bot's prefix. **(options: `your-bots-prefix`)** [Link](https://github.com/Prince527GitHub/ServerSMP-BOT/blob/wiki/ServerSMP%20-%20BOT/prefix.md)
 
 ### MONGO
-> Your mongodb url. **(options: `your-mongodb-url`)** [Link]()
+> Your mongodb url. **(options: `your-mongodb-url`)** [Link](https://github.com/Prince527GitHub/ServerSMP-BOT/blob/wiki/ServerSMP%20-%20BOT/mongo.md)
 
 ### PORT
-> Port for the webserver. **(options: `port`)** [Link]()
+> Port for the webserver. **(options: `port`)** [Link](https://github.com/Prince527GitHub/ServerSMP-BOT/blob/wiki/ServerSMP%20-%20BOT/port.md)
 
 ### DISTOKEN
-> Your disbot token. **(options: `your-disbot-token`, `false`)** [Link]()
+> Your disbot token. **(options: `your-disbot-token`, `false`)** [Link](https://github.com/Prince527GitHub/ServerSMP-BOT/blob/wiki/ServerSMP%20-%20BOT/distoken.md)
 
 ### OWNER
-> Owners ids, you can have more then one. **(options: `discord-user-ids`)** [Link]()
+> Owners ids, you can have more then one. **(options: `discord-user-ids`)** [Link](https://github.com/Prince527GitHub/ServerSMP-BOT/blob/wiki/ServerSMP%20-%20BOT/owner.md)
 
 ### STATUS TYPE
-> What type of status does the bot use? **(options: `playing`, `listening`, or `watching`)** [Link]()
+> What type of status does the bot use? **(options: `playing`, `listening`, or `watching`)** [Link](https://github.com/Prince527GitHub/ServerSMP-BOT/blob/wiki/ServerSMP%20-%20BOT/status%20type.md)
 
 ### STATUS
-> What status does the bot display. **(options: `what-ever-you-want`) (available variables: `{guildsCount}`, `{usersCount}`, `{botPrefix}` and `{channelsCount}`)** [Link]()
+> What status does the bot display. **(options: `what-ever-you-want`) (available variables: `{guildsCount}`, `{usersCount}`, `{botPrefix}` and `{channelsCount}`)** [Link](https://github.com/Prince527GitHub/ServerSMP-BOT/blob/wiki/ServerSMP%20-%20BOT/status.md)
 
 ### OSU API
-> Your osu api key. **(options: `your-osu-key`, `false`)** [Link]()
+> Your osu api key. **(options: `your-osu-key`, `false`)** [Link](https://github.com/Prince527GitHub/ServerSMP-BOT/blob/wiki/ServerSMP%20-%20BOT/osu%20api.md)
 
 ### REPORT
-> How you want reports to be sent. **(options: [ *{ `USER`, `SERVER` }*, *{ `user-id`, `channel-id` }* ] )** [Link]()
+> How you want reports to be sent. **(options: [ *{ `USER`, `SERVER` }*, *{ `user-id`, `channel-id` }* ] )** [Link](https://github.com/Prince527GitHub/ServerSMP-BOT/blob/wiki/ServerSMP%20-%20BOT/report.md)
 
 ### FORTNITE TRACKER
-> Your fortnite tracker api key. **(options: `your-api-key`, `false`)** [Link]()
-
-### CHAT BOT
-> Your monkey dev api key or not **(options: [ *{ `1`, `2` }*, *{ < `your-api-key`, `false` >, `nothing` }* ] )** [Link]()
+> Your fortnite tracker api key. **(options: `your-api-key`, `false`)** [Link](https://github.com/Prince527GitHub/ServerSMP-BOT/blob/wiki/ServerSMP%20-%20BOT/fortnite%20tracker.md)
 
 # Config Exsemple
 
@@ -146,9 +143,6 @@ REPORT=USER, 364105797162237952
 
 FORTNITE_TRACKER=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
 # Your fortnite tracker api key (options: your-api-key, false)
-
-CHAT_BOT=1, xxxxxxxxxxxxxxxxxxxxxxxxx
-# Your monkey dev api key (options: [ { 1, 2 }, { your-api-key, nothing } ] )
 ```
 
 # Config Schema
