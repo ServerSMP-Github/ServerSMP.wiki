@@ -15,7 +15,7 @@ The bot has setup for `Local`, `Heroku`, `Glitch`, `Replit` and maybe `Docker`. 
 5. After do `npm start` and the bot starts.
 
 ## Heroku
-This clone's the project to [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/Prince527GitHub/ServerSMP/tree/ServerSMP-BOT-(v12)).
+This clone's the project to [heroku](https://heroku.com/)..
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/Prince527GitHub/ServerSMP/tree/ServerSMP-BOT-(v12))
 
