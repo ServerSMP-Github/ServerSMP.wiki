@@ -17,7 +17,7 @@ The bot has setup for `Local`, `Heroku`, `Glitch`, `Replit` and maybe `Docker`. 
 ## Heroku
 This clone's the project to [heroku](https://heroku.com/deploy?template=https://github.com/Prince527GitHub/ServerSMP/tree/ServerSMP-BOT-(v13)).
 
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/Prince527GitHub/ServerSMP/tree/ServerSMP-BOT-(v13))
 
 ## Glitch (it is from ```Disc 11 by Zhycorp```)
 You can still use Glitch and keep it online in this project.
