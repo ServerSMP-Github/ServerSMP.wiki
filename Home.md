@@ -1,4 +1,4 @@
-![banner](https://github.com/Prince527GitHub/ServerSMP-BOT/blob/web/assets/banner-smp.png?raw=true)
+![banner](https://github.com/Prince527GitHub/ServerSMP/blob/ServerSMP-Web/assets/image/banner/banner-smp.png?raw=true)
 
 Welcome To ServerSMP Wiki!
 
