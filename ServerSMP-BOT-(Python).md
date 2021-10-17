@@ -8,7 +8,6 @@ Hi, this is a version of ServerSMP - BOT for python it's super simple.
 Local: ✔️
 Heroku: ✔️
 Replit: ✔️
-Invite: ✔️
 
 ## Local
 1. So start by downloading it, then extract it.
