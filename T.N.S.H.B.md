@@ -5,7 +5,7 @@ This bot is not for help! When you dm this bot it will get you in contact with a
 ![banner](https://github.com/Prince527GitHub/ServerSMP/blob/ServerSMP-Web/assets/image/banner/banner-t.n.s.h.b.png?raw=true)
 
 # Setup
-The bot has setup for `Local`, `Heroku`, `Glitch`, `Replit` and maybe `Docker`. But also I do host the bot if you want to `Invite` it?
+The bot has setup for `Local`, `Heroku`, `Glitch`, `Replit` and maybe `Docker`.
 
 ## Local
 1. So start by downloading it, then extract it.
@@ -67,11 +67,6 @@ Go to [uptimerobot.com](https://uptimerobot.com/) and create an accout if you do
 ![Uptime robot example](https://i.imgur.com/Qd9LXEy.png)
 
 Your bot should now be good to go, with near 100% uptime.
-
-## Invite
-So ya I do host the bot if you want to invite it.
-
-[Invite](https://discord.com/api/oauth2/authorize?client_id=776913194769449011&permissions=122406775808&scope=bot%20applications.commands)
 
 # Config
 
